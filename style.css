@@ -1,0 +1,47 @@
+@font-face { 
+  font-family: warnock; 
+  src: url('f/WarnockPro-Regular.woff2'); 
+  font-weight: normal; 
+  font-style: normal;
+} 
+@font-face { 
+  font-family: warnock; 
+  src: url('f/WarnockPro-Italics.woff2'); 
+  font-weight: normal; 
+  font-style: italic; 
+} 
+@font-face {
+  font-family: warnock;
+  src: url('f/WarnockPro-Bold.woff2');
+  font-weight: bold; 
+  font-style: normal; 
+}
+
+
+:root {
+    --bg: #130c1c; 
+    --co: #aaf6dd; 
+    --co2: #7aa89d; 
+    background: var(--bg); 
+    color: var(--co); 
+    font-family: warnock, serif; 
+}
+#wrapper {
+    width: 1337px; 
+    margin: auto;
+}
+
+header h1 {
+    letter-spacing: .2em; 
+    font-weight: normal; 
+}
+#banner {
+    border: 4px double var(--co2); 
+    display: block; 
+    margin: auto;
+}
+footer {
+    text-align: center; 
+    letter-spacing: 2px; 
+    color: var(--co2); 
+}
